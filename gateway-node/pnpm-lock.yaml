@@ -101,7 +101,7 @@ importers:
         version: 0.2.7
       '@openclaw/proxyline':
         specifier: 0.3.3
-        version: 0.3.3(undici@8.12.2)
+        version: 0.3.3(undici@8.14.1)
       ajv:
         specifier: 8.20.0
         version: 8.20.0
@@ -187,8 +187,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3
       undici:
-        specifier: 8.12.2
-        version: 8.12.2
+        specifier: 8.14.1
+        version: 8.14.1
       web-push:
         specifier: 4.0.0
         version: 4.0.0(supports-color@7.2.0)
@@ -430,8 +430,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/plugin-sdk
       undici:
-        specifier: 8.12.2
-        version: 8.12.2
+        specifier: 8.14.1
+        version: 8.14.1
 
   extensions/byteplus:
     devDependencies:
@@ -636,8 +636,8 @@ importers:
         specifier: 1.1.38
         version: 1.1.38
       undici:
-        specifier: 8.12.2
-        version: 8.12.2
+        specifier: 8.14.1
+        version: 8.14.1
       ws:
         specifier: 8.23.0
         version: 8.23.0
@@ -1317,8 +1317,8 @@ importers:
   extensions/qa-matrix:
     dependencies:
       undici:
-        specifier: 8.12.2
-        version: 8.12.2
+        specifier: 8.14.1
+        version: 8.14.1
     devDependencies:
       '@openclaw/matrix':
         specifier: workspace:*
@@ -1495,8 +1495,8 @@ importers:
         specifier: 1.1.38
         version: 1.1.38
       undici:
-        specifier: 8.12.2
-        version: 8.12.2
+        specifier: 8.14.1
+        version: 8.14.1
     devDependencies:
       '@openclaw/plugin-sdk':
         specifier: workspace:*
@@ -7564,8 +7564,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.12.2:
-    resolution: {integrity: sha512-XtuDWVdqTLr3NAxm2ly9/hU6kUsJOgGh1RASzMBbsw6aWCOaQzHdW+QQDfdERjfJ2V5vL5pRPa4RetO9UfivDg==}
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   undici@8.5.0:
@@ -9804,9 +9804,9 @@ snapshots:
       jszip: 3.10.2
       tar: 7.5.21
 
-  '@openclaw/proxyline@0.3.3(undici@8.12.2)':
+  '@openclaw/proxyline@0.3.3(undici@8.14.1)':
     dependencies:
-      undici: 8.12.2
+      undici: 8.14.1
 
   '@opentelemetry/api-logs@0.218.0':
     dependencies:
@@ -14251,7 +14251,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.12.2: {}
+  undici@8.14.1: {}
 
   undici@8.5.0: {}
 
